@@ -1,0 +1,96 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+	background-color:   #001a33;
+	font-family: 'Poppins', sans-serif;
+	color:#cc9900;
+}
+
+.home {
+	height: 100vh;
+	color:#cc9900;
+	display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.home h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #cc9900;
+    margin-top: 20px;
+}
+
+.home p {
+    font-size: 1.2rem;
+    color: #806000;
+    margin-bottom: 15px;
+}
+
+.home a {
+    color: #806000;
+    font-weight: 500;
+}
+.home a:hover {
+    color: #ffc61a;
+}
+
+li {
+    margin-left:8px ;
+}
+a {
+    text-decoration: none;
+    }
+
+img.avatar {
+	width:300px; 
+	height:auto;
+}
+
+#about{  
+    min-height: 60vh;
+}
+
+.about_img{
+	width:300px; 
+	height:auto;
+	max-height: 80vh;
+	object-fit: contain;
+	}
+
+#about h3 {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #cc9900;
+    margin-top: 23px;
+}
+
+.btn-custom{
+    background-color:#cc9900 ;
+    color: #001a33;
+    font-weight: bold;
+}
+
+#skills h3 {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #cc9900;
+}
+
+#skills {
+    min-height: 60vh;
+}
+
+.skill-icon { 
+    width: 90px;
+    height: auto;
+}
+
+.skill_card{
+    border-radius: 30px;
+    background-color:   #0B1D39;
+}
+
